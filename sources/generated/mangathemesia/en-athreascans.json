@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "en-athreascans",
+  "name": "Athrea Scans",
+  "baseUrl": "https://athreascans.com",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "MIXED"
+}

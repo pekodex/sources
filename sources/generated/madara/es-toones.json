@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "es-toones",
+  "name": "Toon-es",
+  "baseUrl": "https://toon-es.com",
+  "languages": [
+    "es"
+  ],
+  "contentWarning": "NSFW"
+}

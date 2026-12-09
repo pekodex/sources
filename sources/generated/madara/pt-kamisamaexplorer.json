@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "pt-kamisamaexplorer",
+  "name": "Kami Sama Explorer",
+  "baseUrl": "https://leitor.kamisama.com.br",
+  "languages": [
+    "pt-BR"
+  ],
+  "contentWarning": "SAFE"
+}

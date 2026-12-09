@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "ar-nijitranslations",
+  "name": "Niji Translations",
+  "baseUrl": "https://niji-translations.com",
+  "languages": [
+    "ar"
+  ],
+  "contentWarning": "SAFE"
+}

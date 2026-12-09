@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "en-comicasura",
+  "name": "Comic Asura",
+  "baseUrl": "https://comicasura.net",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "MIXED"
+}

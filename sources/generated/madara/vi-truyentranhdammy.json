@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "vi-truyentranhdammy",
+  "name": "Truyen tranh dam my",
+  "baseUrl": "https://truyentranhdammyy.site",
+  "languages": [
+    "vi"
+  ],
+  "contentWarning": "NSFW"
+}

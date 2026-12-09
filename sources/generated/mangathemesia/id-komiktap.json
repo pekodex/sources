@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-komiktap",
+  "name": "Komiktap",
+  "baseUrl": "https://komiktap.info",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "NSFW"
+}

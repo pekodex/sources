@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "tr-koreliscans",
+  "name": "Koreli Scans",
+  "baseUrl": "https://www.nabicix.com",
+  "languages": [
+    "tr"
+  ],
+  "contentWarning": "SAFE"
+}

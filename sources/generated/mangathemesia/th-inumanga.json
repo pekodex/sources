@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "th-inumanga",
+  "name": "Inu Manga",
+  "baseUrl": "https://www.inu-manga.net",
+  "languages": [
+    "th"
+  ],
+  "contentWarning": "MIXED"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-apkomik",
+  "name": "APKOMIK",
+  "baseUrl": "https://01.apkomik.com",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "SAFE"
+}

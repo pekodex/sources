@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-kuromanga",
+  "name": "Kuro Manga",
+  "baseUrl": "https://kuromanga.id",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "SAFE"
+}

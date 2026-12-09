@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "en-manhwa68",
+  "name": "Manhwa68",
+  "baseUrl": "https://manhwa68.com",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "NSFW"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "en-kingofshojo",
+  "name": "King of Shojo",
+  "baseUrl": "https://kingofshojo.com",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "MIXED"
+}

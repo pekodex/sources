@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "tr-amangaplanet",
+  "name": "Amanga Planet",
+  "baseUrl": "https://www.amangaplanet.com.tr",
+  "languages": [
+    "tr"
+  ],
+  "contentWarning": "MIXED"
+}

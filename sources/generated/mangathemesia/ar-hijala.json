@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "ar-hijala",
+  "name": "Hijala",
+  "baseUrl": "https://hijala.com",
+  "languages": [
+    "ar"
+  ],
+  "contentWarning": "SAFE"
+}

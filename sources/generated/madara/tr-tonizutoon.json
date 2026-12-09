@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "tr-tonizutoon",
+  "name": "TonizuToon",
+  "baseUrl": "https://tonizu.top",
+  "languages": [
+    "tr"
+  ],
+  "contentWarning": "MIXED"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "en-manhuahot",
+  "name": "ManhuaHot",
+  "baseUrl": "https://manhuahot.com",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "SAFE"
+}

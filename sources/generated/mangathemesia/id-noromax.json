@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-noromax",
+  "name": "Noromax",
+  "baseUrl": "https://noromax02.my.id",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "SAFE"
+}

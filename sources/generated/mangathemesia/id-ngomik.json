@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-ngomik",
+  "name": "Ngomik (unoriginal)",
+  "baseUrl": "https://02.ngomik.cc",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "SAFE"
+}

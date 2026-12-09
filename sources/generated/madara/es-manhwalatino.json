@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "es-manhwalatino",
+  "name": "Manhwa-Latino",
+  "baseUrl": "https://manhwa-es.com",
+  "mirrors": [
+    "https://manhwa-latino.com"
+  ],
+  "languages": [
+    "es"
+  ],
+  "contentWarning": "MIXED"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-izanamiscans",
+  "name": "Izanami Scans",
+  "baseUrl": "https://izanamiscans.my.id",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "SAFE"
+}

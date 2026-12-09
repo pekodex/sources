@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "tr-patimanga",
+  "name": "Pati Manga",
+  "baseUrl": "https://www.patimanga.com",
+  "languages": [
+    "tr"
+  ],
+  "contentWarning": "SAFE"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "th-mangastep",
+  "name": "Mangastep",
+  "baseUrl": "https://mangastep.com",
+  "languages": [
+    "th"
+  ],
+  "contentWarning": "MIXED"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "tr-nonafansub",
+  "name": "Nona Fansub",
+  "baseUrl": "https://nonafansub.com",
+  "languages": [
+    "tr"
+  ],
+  "contentWarning": "MIXED"
+}

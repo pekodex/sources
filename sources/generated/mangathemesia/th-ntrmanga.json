@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "th-ntrmanga",
+  "name": "NTR-Manga",
+  "baseUrl": "https://www.ntr-manga.net",
+  "languages": [
+    "th"
+  ],
+  "contentWarning": "NSFW"
+}

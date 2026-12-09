@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "pt-blackparadise",
+  "name": "Black Paradise",
+  "baseUrl": "https://blackparadiseyaoi.com",
+  "languages": [
+    "pt-BR"
+  ],
+  "contentWarning": "NSFW"
+}

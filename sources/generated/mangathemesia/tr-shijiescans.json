@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "tr-shijiescans",
+  "name": "Shijie Scans",
+  "baseUrl": "https://shijiescans.com",
+  "languages": [
+    "tr"
+  ],
+  "contentWarning": "SAFE"
+}

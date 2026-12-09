@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "en-apcomics",
+  "name": "AP Comics",
+  "baseUrl": "https://apcomics.org",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "NSFW"
+}

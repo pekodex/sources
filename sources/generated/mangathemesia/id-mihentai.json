@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-mihentai",
+  "name": "Mihentai",
+  "baseUrl": "https://mihentai.net",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "NSFW"
+}

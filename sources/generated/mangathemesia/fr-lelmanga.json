@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "fr-lelmanga",
+  "name": "Lelmanga",
+  "baseUrl": "https://www.lelmanga.com",
+  "languages": [
+    "fr"
+  ],
+  "contentWarning": "SAFE"
+}

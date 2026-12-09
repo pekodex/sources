@@ -1,0 +1,31 @@
+name: Validate Manifests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout sources
+        uses: actions/checkout@v4
+        with:
+          path: sources
+
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.24'
+
+      - name: Checkout peko/go CLI
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/go
+          path: go
+
+      - name: Build peko CLI and validate all manifests
+        run: |
+          cd go && go build -o ../peko ./cmd/pekodex
+          cd ../sources && ../pekodex validate sources

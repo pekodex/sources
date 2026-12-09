@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "th-tanukimanga",
+  "name": "Tanuki-Manga",
+  "baseUrl": "https://www.tanuki-manga.net",
+  "languages": [
+    "th"
+  ],
+  "contentWarning": "MIXED"
+}

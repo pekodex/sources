@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "th-one08read",
+  "name": "108Read",
+  "baseUrl": "https://www.108read.com",
+  "languages": [
+    "th"
+  ],
+  "contentWarning": "NSFW"
+}

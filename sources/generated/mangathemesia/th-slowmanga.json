@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "th-slowmanga",
+  "name": "Slow Manga",
+  "baseUrl": "https://www.slow-manga.net",
+  "languages": [
+    "th"
+  ],
+  "contentWarning": "MIXED"
+}

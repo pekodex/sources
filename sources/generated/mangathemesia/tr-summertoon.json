@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "tr-summertoon",
+  "name": "SummerToon",
+  "baseUrl": "https://summertoons.org",
+  "languages": [
+    "tr"
+  ],
+  "contentWarning": "SAFE"
+}

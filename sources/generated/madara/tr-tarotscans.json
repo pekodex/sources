@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "tr-tarotscans",
+  "name": "Tarot Scans",
+  "baseUrl": "https://www.tarotscans.com",
+  "languages": [
+    "tr"
+  ],
+  "contentWarning": "SAFE"
+}

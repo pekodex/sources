@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "en-manhwahubto",
+  "name": "ManhwaHub.to",
+  "baseUrl": "https://manhwahub.to",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "NSFW"
+}

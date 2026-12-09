@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "en-toonizy",
+  "name": "Toonizy",
+  "baseUrl": "https://toonizy.com",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "MIXED"
+}

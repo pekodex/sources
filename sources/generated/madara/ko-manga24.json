@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "ko-manga24",
+  "name": "Manga24",
+  "baseUrl": "https://ko.manga24.net",
+  "languages": [
+    "ko"
+  ],
+  "contentWarning": "NSFW"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "ar-lavascans",
+  "name": "Lava Scans",
+  "baseUrl": "https://lavascans.com",
+  "languages": [
+    "ar"
+  ],
+  "contentWarning": "SAFE"
+}

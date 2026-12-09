@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "tr-strayfansub",
+  "name": "Stray Fansub",
+  "baseUrl": "https://strayfansub.buzz",
+  "languages": [
+    "tr"
+  ],
+  "contentWarning": "NSFW"
+}

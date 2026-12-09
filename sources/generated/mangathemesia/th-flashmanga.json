@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "th-flashmanga",
+  "name": "Flash-Manga",
+  "baseUrl": "https://www.flash-manga.net",
+  "languages": [
+    "th"
+  ],
+  "contentWarning": "SAFE"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-komikdewasaart",
+  "name": "Komik Dewasa Art",
+  "baseUrl": "https://komikdewasa.art",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "NSFW"
+}

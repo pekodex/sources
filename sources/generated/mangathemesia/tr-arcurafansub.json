@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "tr-arcurafansub",
+  "name": "Arcura Fansub",
+  "baseUrl": "https://arcurafansub.com",
+  "languages": [
+    "tr"
+  ],
+  "contentWarning": "MIXED"
+}

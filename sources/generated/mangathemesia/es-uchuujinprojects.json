@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "es-uchuujinprojects",
+  "name": "Uchuujin Projects",
+  "baseUrl": "https://uchuujinmangas.com",
+  "languages": [
+    "es"
+  ],
+  "contentWarning": "MIXED"
+}

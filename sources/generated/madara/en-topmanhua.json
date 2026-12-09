@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "en-topmanhua",
+  "name": "Top Manhua",
+  "baseUrl": "https://mangatop.org",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "MIXED"
+}

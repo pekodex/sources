@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "tr-zenithscans",
+  "name": "Zenith Scans",
+  "baseUrl": "https://zenithscans.com",
+  "languages": [
+    "tr"
+  ],
+  "contentWarning": "SAFE"
+}

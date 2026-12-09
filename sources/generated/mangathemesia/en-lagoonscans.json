@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "en-lagoonscans",
+  "name": "Lagoon Scans",
+  "baseUrl": "https://lagoonscans.com",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "SAFE"
+}

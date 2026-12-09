@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "th-doujin69",
+  "name": "Doujin69",
+  "baseUrl": "https://doujin69.com",
+  "languages": [
+    "th"
+  ],
+  "contentWarning": "NSFW"
+}

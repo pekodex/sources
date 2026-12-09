@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "all-lectorhentai",
+  "name": "Lector Hentai",
+  "baseUrl": "https://lectorhentai.com",
+  "languages": [
+    "en",
+    "es",
+    "fr",
+    "pt-BR",
+    "ru"
+  ],
+  "contentWarning": "NSFW"
+}

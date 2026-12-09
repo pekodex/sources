@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "th-toomtammanga",
+  "name": "ToomTam-Manga",
+  "baseUrl": "https://toomtam-manga.com",
+  "languages": [
+    "th"
+  ],
+  "contentWarning": "MIXED"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "pt-tsundokutraducoes",
+  "name": "Tsundoku Traduções",
+  "baseUrl": "https://tsundoku.com.br",
+  "languages": [
+    "pt-BR"
+  ],
+  "contentWarning": "MIXED"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "en-mangadistrict",
+  "name": "Manga District",
+  "baseUrl": "https://mangadistrict.com",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "MIXED"
+}

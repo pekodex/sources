@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "all-miauscan",
+  "name": "Miau Scan",
+  "baseUrl": "https://leer.lectovela.com",
+  "languages": [
+    "es",
+    "pt-BR"
+  ],
+  "contentWarning": "MIXED"
+}

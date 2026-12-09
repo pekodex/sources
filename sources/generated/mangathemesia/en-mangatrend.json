@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "en-mangatrend",
+  "name": "Manga Trend",
+  "baseUrl": "https://mangatrend.org",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "SAFE"
+}

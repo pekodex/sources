@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "en-aquamanga",
+  "name": "Aqua Manga",
+  "baseUrl": "https://aquamanga.io",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "SAFE"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "cs-evilproduction",
+  "name": "Evil production",
+  "baseUrl": "https://evil-manga.eu",
+  "languages": [
+    "cs"
+  ],
+  "contentWarning": "NSFW"
+}

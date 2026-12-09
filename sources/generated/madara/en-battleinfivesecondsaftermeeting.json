@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "en-battleinfivesecondsaftermeeting",
+  "name": "Battle In 5 Seconds After Meeting",
+  "baseUrl": "https://www.deatte5.com",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "SAFE"
+}

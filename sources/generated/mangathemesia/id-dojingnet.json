@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-dojingnet",
+  "name": "Dojing.net",
+  "baseUrl": "https://dojing.net",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "NSFW"
+}

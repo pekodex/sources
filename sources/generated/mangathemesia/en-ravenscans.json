@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "en-ravenscans",
+  "name": "Raven Scans",
+  "baseUrl": "https://ravenscans.org",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "MIXED"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "es-rakuentranslations",
+  "name": "Rakuen Translations",
+  "baseUrl": "https://rakuentranslations.com",
+  "languages": [
+    "es"
+  ],
+  "contentWarning": "SAFE"
+}

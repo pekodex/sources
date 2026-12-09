@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-manhwalistid",
+  "name": "Manhwa List",
+  "baseUrl": "https://m1.manhwalist.my.id",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "SAFE"
+}

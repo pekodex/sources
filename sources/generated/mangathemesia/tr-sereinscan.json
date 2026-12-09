@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "tr-sereinscan",
+  "name": "Serein Scan",
+  "baseUrl": "https://sereinscan.com",
+  "languages": [
+    "tr"
+  ],
+  "contentWarning": "SAFE"
+}

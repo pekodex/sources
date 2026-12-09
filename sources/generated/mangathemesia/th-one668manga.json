@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "th-one668manga",
+  "name": "1668Manga",
+  "baseUrl": "https://1668manga.com",
+  "languages": [
+    "th"
+  ],
+  "contentWarning": "MIXED"
+}

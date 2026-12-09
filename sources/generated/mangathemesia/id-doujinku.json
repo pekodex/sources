@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-doujinku",
+  "name": "Doujinku",
+  "baseUrl": "https://doujinku.org",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "NSFW"
+}

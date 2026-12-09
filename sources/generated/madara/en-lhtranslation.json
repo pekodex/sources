@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "en-lhtranslation",
+  "name": "LHTranslation",
+  "baseUrl": "https://lhtranslation.net",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "SAFE"
+}

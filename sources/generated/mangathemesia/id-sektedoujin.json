@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-sektedoujin",
+  "name": "Sekte Doujin",
+  "baseUrl": "https://sektedoujin.cc",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "NSFW"
+}

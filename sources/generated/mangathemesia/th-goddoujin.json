@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "th-goddoujin",
+  "name": "God-Doujin",
+  "baseUrl": "https://god-doujin.com",
+  "languages": [
+    "th"
+  ],
+  "contentWarning": "NSFW"
+}

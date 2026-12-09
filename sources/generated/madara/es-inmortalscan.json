@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "es-inmortalscan",
+  "name": "Inmortal Scan",
+  "baseUrl": "https://scan-inmortal.com",
+  "languages": [
+    "es"
+  ],
+  "contentWarning": "SAFE"
+}

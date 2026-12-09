@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "fr-pantheonscan",
+  "name": "Pantheon Scan",
+  "baseUrl": "https://pantheon-scan.com",
+  "languages": [
+    "fr"
+  ],
+  "contentWarning": "MIXED"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-manhwalandbaby",
+  "name": "ManhwaLand.baby (unoriginal)",
+  "baseUrl": "https://www.manhwaland.baby",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "NSFW"
+}

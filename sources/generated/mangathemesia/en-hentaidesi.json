@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "en-hentaidesi",
+  "name": "Hentai Desi",
+  "baseUrl": "https://hentaidesi.com",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "NSFW"
+}

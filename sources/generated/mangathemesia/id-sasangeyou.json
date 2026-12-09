@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-sasangeyou",
+  "name": "Sasangeyou",
+  "baseUrl": "https://sasangeyou.net",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "NSFW"
+}

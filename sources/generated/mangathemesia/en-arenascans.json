@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "en-arenascans",
+  "name": "Arena Scans",
+  "baseUrl": "https://arenascan.com",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "MIXED"
+}

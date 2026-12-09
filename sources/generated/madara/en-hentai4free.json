@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "en-hentai4free",
+  "name": "Hentai4Free",
+  "baseUrl": "https://hentai4free.net",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "NSFW"
+}

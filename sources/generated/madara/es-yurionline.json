@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "es-yurionline",
+  "name": "Yuri-Online",
+  "baseUrl": "https://yuri-online.com",
+  "languages": [
+    "es"
+  ],
+  "contentWarning": "MIXED"
+}

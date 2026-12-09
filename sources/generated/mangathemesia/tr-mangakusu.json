@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "tr-mangakusu",
+  "name": "Manga Kusu",
+  "baseUrl": "https://mangakusu.com",
+  "languages": [
+    "tr"
+  ],
+  "contentWarning": "SAFE"
+}

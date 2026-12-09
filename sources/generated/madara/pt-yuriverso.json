@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "pt-yuriverso",
+  "name": "Yuri on Air",
+  "baseUrl": "https://yurionair.top",
+  "languages": [
+    "pt-BR"
+  ],
+  "contentWarning": "MIXED"
+}

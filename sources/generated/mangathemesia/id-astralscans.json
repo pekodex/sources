@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-astralscans",
+  "name": "Astral Scans",
+  "baseUrl": "https://astralscans.site",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "NSFW"
+}

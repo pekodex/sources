@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "en-mangafree",
+  "name": "Mangafree",
+  "baseUrl": "https://mangafree.info",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "NSFW"
+}

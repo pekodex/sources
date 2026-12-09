@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "es-undertranslations",
+  "name": "UnderTranslations",
+  "baseUrl": "https://undertranslations.com",
+  "languages": [
+    "es"
+  ],
+  "contentWarning": "SAFE"
+}

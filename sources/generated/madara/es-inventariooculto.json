@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "es-inventariooculto",
+  "name": "Inventario Oculto",
+  "baseUrl": "https://inventariooculto.com",
+  "languages": [
+    "es"
+  ],
+  "contentWarning": "SAFE"
+}

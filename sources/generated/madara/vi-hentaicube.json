@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "vi-hentaicube",
+  "name": "CBHentai",
+  "baseUrl": "https://2tencb.pro",
+  "languages": [
+    "vi"
+  ],
+  "contentWarning": "NSFW"
+}

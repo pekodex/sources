@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "en-brainrotcomics",
+  "name": "BrainRotComics",
+  "baseUrl": "https://brainrotcomics.com",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "SAFE"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "pt-amuy",
+  "name": "Amuy",
+  "baseUrl": "https://apenasmaisumyaoi.com",
+  "languages": [
+    "pt-BR"
+  ],
+  "contentWarning": "MIXED"
+}

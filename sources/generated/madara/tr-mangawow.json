@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "tr-mangawow",
+  "name": "MangaWOW",
+  "baseUrl": "https://mangawow.org",
+  "languages": [
+    "tr"
+  ],
+  "contentWarning": "SAFE"
+}

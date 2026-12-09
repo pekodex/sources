@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "ar-areamanga",
+  "name": "Area Manga",
+  "baseUrl": "https://ar.kenmanga.com",
+  "languages": [
+    "ar"
+  ],
+  "contentWarning": "SAFE"
+}

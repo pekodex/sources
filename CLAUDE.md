@@ -1,0 +1,1 @@
+Siga as instruções de `@AGENTS.md` e utilize as ferramentas do servidor MCP `peko` (`.mcp.json`) ou a CLI `dart run peko` para inspecionar URLs, testar seletores, validar manifestos, rodar testes ao vivo e gerar documentação de sources.

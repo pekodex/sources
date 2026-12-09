@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "fr-mabrute",
+  "name": "Ma Brute",
+  "baseUrl": "https://mabrute.com",
+  "languages": [
+    "fr"
+  ],
+  "contentWarning": "NSFW"
+}

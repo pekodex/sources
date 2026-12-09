@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "th-sodsaime",
+  "name": "Sodsaime",
+  "baseUrl": "https://www.xn--l3c0azab5a2gta.com",
+  "languages": [
+    "th"
+  ],
+  "contentWarning": "MIXED"
+}

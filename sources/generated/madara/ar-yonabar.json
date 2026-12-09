@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "ar-yonabar",
+  "name": "Yona Bar",
+  "baseUrl": "https://yonaber.com",
+  "languages": [
+    "ar"
+  ],
+  "contentWarning": "NSFW"
+}

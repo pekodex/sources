@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "th-doujinxh",
+  "name": "Doujinx-H",
+  "baseUrl": "https://doujinx-h.com",
+  "languages": [
+    "th"
+  ],
+  "contentWarning": "NSFW"
+}

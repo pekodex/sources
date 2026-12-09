@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "es-bokugentranslation",
+  "name": "BokugenTranslation",
+  "baseUrl": "https://bokugents.com",
+  "languages": [
+    "es"
+  ],
+  "contentWarning": "SAFE"
+}

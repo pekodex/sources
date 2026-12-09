@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "tr-yaoiflix",
+  "name": "Yaoi Flix",
+  "baseUrl": "https://yaoiflix.fit",
+  "languages": [
+    "tr"
+  ],
+  "contentWarning": "NSFW"
+}

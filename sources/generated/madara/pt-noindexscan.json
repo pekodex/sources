@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "pt-noindexscan",
+  "name": "Hanami Heaven",
+  "baseUrl": "https://hanamiheaven.org",
+  "languages": [
+    "pt-BR"
+  ],
+  "contentWarning": "NSFW"
+}

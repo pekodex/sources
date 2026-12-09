@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "en-rizzcomic",
+  "name": "Rizz Comic",
+  "baseUrl": "https://rizzfables.com",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "SAFE"
+}

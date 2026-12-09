@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "tr-raindropfansub",
+  "name": "Raindrop Fansub",
+  "baseUrl": "https://www.raindropteamfan.com",
+  "languages": [
+    "tr"
+  ],
+  "contentWarning": "SAFE"
+}

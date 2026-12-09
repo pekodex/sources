@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-komikmu",
+  "name": "Komikmu",
+  "baseUrl": "https://komikmu.top",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "NSFW"
+}

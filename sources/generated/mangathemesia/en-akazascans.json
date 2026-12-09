@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "en-akazascans",
+  "name": "Akaza Scans",
+  "baseUrl": "https://akazascans.org",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "SAFE"
+}

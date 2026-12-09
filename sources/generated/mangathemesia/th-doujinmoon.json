@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "th-doujinmoon",
+  "name": "Doujin Moon",
+  "baseUrl": "https://doujinmoon.com",
+  "languages": [
+    "th"
+  ],
+  "contentWarning": "NSFW"
+}

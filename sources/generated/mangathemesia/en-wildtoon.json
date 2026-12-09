@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "en-wildtoon",
+  "name": "Wildtoon",
+  "baseUrl": "https://wildtoon.com",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "NSFW"
+}

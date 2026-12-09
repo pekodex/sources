@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "tr-laviniafansub",
+  "name": "Lavinia Fansub",
+  "baseUrl": "https://laviniafansub.my",
+  "languages": [
+    "tr"
+  ],
+  "contentWarning": "NSFW"
+}

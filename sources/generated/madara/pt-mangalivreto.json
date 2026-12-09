@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "pt-mangalivreto",
+  "name": "Manga Livre.to",
+  "baseUrl": "https://mangalivre.to",
+  "languages": [
+    "pt-BR"
+  ],
+  "contentWarning": "MIXED"
+}

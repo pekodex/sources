@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "ar-goonscans",
+  "name": "Goon Scans",
+  "baseUrl": "https://goonscans.org",
+  "languages": [
+    "ar"
+  ],
+  "contentWarning": "NSFW"
+}

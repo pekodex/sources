@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "en-rokaricomics",
+  "name": "RokariComics",
+  "baseUrl": "https://rokaricomics.com",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "SAFE"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-manhwadesu",
+  "name": "ManhwaDesu",
+  "baseUrl": "https://manhwadesu.rest",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "NSFW"
+}

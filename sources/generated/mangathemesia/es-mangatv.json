@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "es-mangatv",
+  "name": "Manga TV",
+  "baseUrl": "https://mangatv.net",
+  "languages": [
+    "es"
+  ],
+  "contentWarning": "MIXED"
+}

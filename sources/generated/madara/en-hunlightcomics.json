@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "en-hunlightcomics",
+  "name": "Hunlight Comics",
+  "baseUrl": "https://hunlightcomics.com",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "MIXED"
+}

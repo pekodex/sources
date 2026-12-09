@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "en-thunderscans",
+  "name": "Thunder Scans",
+  "baseUrl": "https://en-thunderscans.com",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "SAFE"
+}

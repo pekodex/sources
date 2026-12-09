@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "pt-tiamanhwa",
+  "name": "Tia Manhwa",
+  "baseUrl": "https://tiamanhwa.com",
+  "languages": [
+    "pt-BR"
+  ],
+  "contentWarning": "NSFW"
+}

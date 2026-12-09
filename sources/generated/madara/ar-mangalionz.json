@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "ar-mangalionz",
+  "name": "MangaLionz",
+  "baseUrl": "https://manga-lionz.org",
+  "languages": [
+    "ar"
+  ],
+  "contentWarning": "SAFE"
+}

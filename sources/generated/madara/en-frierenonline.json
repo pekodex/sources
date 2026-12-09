@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "en-frierenonline",
+  "name": "Frieren Online",
+  "baseUrl": "https://www.frieren.online",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "SAFE"
+}

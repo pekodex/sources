@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/madara.json",
+  "id": "es-dragontranslationorg",
+  "name": "DragonTranslation.org",
+  "baseUrl": "https://dragontranslation.org",
+  "languages": [
+    "es"
+  ],
+  "contentWarning": "MIXED"
+}

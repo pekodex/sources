@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-mangasusu",
+  "name": "Mangasusu",
+  "baseUrl": "https://mangasusuku.com",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "NSFW"
+}

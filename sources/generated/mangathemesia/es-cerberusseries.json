@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "es-cerberusseries",
+  "name": "Cerberus Series",
+  "baseUrl": "https://legionscans.com/wp",
+  "languages": [
+    "es"
+  ],
+  "contentWarning": "SAFE"
+}

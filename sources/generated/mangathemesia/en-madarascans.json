@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "en-madarascans",
+  "name": "Madara Scans",
+  "baseUrl": "https://madarascans.net",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "SAFE"
+}

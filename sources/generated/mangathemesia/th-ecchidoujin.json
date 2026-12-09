@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "th-ecchidoujin",
+  "name": "Ecchi-Doujin",
+  "baseUrl": "https://ecchi-doujin.com",
+  "languages": [
+    "th"
+  ],
+  "contentWarning": "NSFW"
+}

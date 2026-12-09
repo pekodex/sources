@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "en-erosscans",
+  "name": "Scythe Scans",
+  "baseUrl": "https://scythescans.com",
+  "languages": [
+    "en"
+  ],
+  "contentWarning": "SAFE"
+}

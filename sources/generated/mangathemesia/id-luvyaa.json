@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-luvyaa",
+  "name": "Luvyaa",
+  "baseUrl": "https://v6.luvyaa.co",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "MIXED"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "extends": "../../presets/mangathemesia.json",
+  "id": "id-kanzenin",
+  "name": "Kanzenin",
+  "baseUrl": "https://kanzenin.info",
+  "languages": [
+    "id"
+  ],
+  "contentWarning": "NSFW"
+}

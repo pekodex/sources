@@ -6,7 +6,8 @@
   "contentWarning": "MIXED",
   "defaults": {
     "coverQuality": ".512.jpg",
-    "contentRatings": ["safe", "suggestive", "erotica"]
+    "contentRatings": ["safe", "suggestive", "erotica"],
+    "dataSaver": false
   },
   "http": {
     "headers": {
@@ -122,6 +123,10 @@
             { "path": "$.attributes.title[*]", "transforms": [{ "op": "first" }] }
           ]
         },
+        "contentRating": "$.attributes.contentRating",
+        "demographic": "$.attributes.publicationDemographic",
+        "originalLanguage": "$.attributes.originalLanguage",
+        "availableLanguages": "$.attributes.availableTranslatedLanguages[*]",
         "thumbnailUrl": {
           "template": "{{notEmpty($.relationships[?(@.type=='cover_art')].attributes.fileName | first) ? 'https://uploads.mangadex.org/covers/' + $.id + '/' + ($.relationships[?(@.type=='cover_art')].attributes.fileName | first) + prefs.coverQuality : ''}}"
         }
@@ -157,6 +162,10 @@
         "authors": "$.relationships[?(@.type=='author')].attributes.name",
         "artists": "$.relationships[?(@.type=='artist')].attributes.name",
         "genres": "$.attributes.tags[*].attributes.name.en",
+        "contentRating": "$.attributes.contentRating",
+        "demographic": "$.attributes.publicationDemographic",
+        "originalLanguage": "$.attributes.originalLanguage",
+        "availableLanguages": "$.attributes.availableTranslatedLanguages[*]",
         "thumbnailUrl": {
           "template": "{{notEmpty($.relationships[?(@.type=='cover_art')].attributes.fileName | first) ? 'https://uploads.mangadex.org/covers/' + $.id + '/' + ($.relationships[?(@.type=='cover_art')].attributes.fileName | first) + prefs.coverQuality : ''}}"
         },
@@ -219,10 +228,10 @@
       "method": "GET",
       "path": "/at-home/server/{{chapter.url}}",
       "responseType": "json",
-      "items": "$.chapter.data[*]",
+      "items": "{{prefs.dataSaver ? '$.chapter.dataSaver[*]' : '$.chapter.data[*]'}}",
       "map": {
         "imageUrl": {
-          "template": "{{doc.baseUrl}}/data/{{doc.chapter.hash}}/{{$}}"
+          "template": "{{doc.baseUrl}}/{{prefs.dataSaver ? 'data-saver' : 'data'}}/{{doc.chapter.hash}}/{{$}}"
         }
       }
     }

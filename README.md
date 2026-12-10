@@ -1,3 +1,4 @@
+<!-- pekodex:header:start -->
 <div align="center">
   <img src="assets/logo.png" alt="Pekodex Sources" width="140" />
 
@@ -6,6 +7,7 @@
   <p><strong>Official catalog of declarative Pekodex v1 manga source manifests, shared theme presets, health inventory, and AI contributor tooling.</strong></p>
 
   <p>
+    <a href="https://github.com/pekodex/sources/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/pekodex/sources/validate.yml?branch=main&style=flat-square&label=Validate" alt="Validate Manifests" /></a>
     <a href="https://github.com/pekodex/spec"><img src="https://img.shields.io/badge/Pekodex-v1-2EA44F?style=flat-square" alt="Pekodex v1" /></a>
     <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License" /></a>
   </p>
@@ -17,6 +19,7 @@
     <a href="https://github.com/pekodex/dart">Dart</a>
   </p>
 </div>
+<!-- pekodex:header:end -->
 
 ## Structure
 
@@ -51,6 +54,7 @@ pekodex test-live sources/mangaball.json --lang pt-BR
 
 Open this repository in any MCP-compatible AI coding client (Claude Code, Cursor, Gemini CLI, etc.). `.mcp.json`, `AGENTS.md`, and `.agents/skills/add-pekodex-source` are picked up automatically — just paste a manga site URL and ask the assistant to add it as a Pekodex source.
 
+<!-- pekodex:footer:start -->
 ## Ecosystem
 
 | Repository | Description |
@@ -67,3 +71,4 @@ MIT — see [`LICENSE`](./LICENSE).
 <div align="center">
   <sub>Part of the <a href="https://github.com/pekodex"><strong>Pekodex</strong></a> ecosystem · Built for Kiwi Mangá</sub>
 </div>
+<!-- pekodex:footer:end -->

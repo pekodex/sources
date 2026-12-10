@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "id": "novelcool",
+  "name": "NovelCool",
+  "version": "1.0.0",
+  "baseUrl": "https://www.novelcool.com",
+  "mirrors": [
+    "https://br.novelcool.com",
+    "https://es.novelcool.com",
+    "https://fr.novelcool.com",
+    "https://de.novelcool.com",
+    "https://it.novelcool.com",
+    "https://ru.novelcool.com"
+  ],
+  "languages": [
+    "en",
+    "pt-BR",
+    "es",
+    "fr",
+    "de",
+    "it",
+    "ru"
+  ],
+  "langMap": {
+    "en": ["www"],
+    "pt": ["br"],
+    "pt-BR": ["br"],
+    "pt-PT": ["br"],
+    "br": ["br"],
+    "es": ["es"],
+    "es-LA": ["es"],
+    "fr": ["fr"],
+    "de": ["de"],
+    "it": ["it"],
+    "ru": ["ru"]
+  },
+  "contentWarning": "MIXED",
+  "http": {
+    "timeoutSeconds": 20,
+    "rateLimitPerSecond": 3,
+    "headers": {
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+  },
+  "imageHeaders": [
+    {
+      "hostPattern": "*",
+      "headers": {
+        "Referer": "https://www.novelcool.com/"
+      }
+    }
+  ],
+  "webUrls": {
+    "manga": "{{manga.url}}",
+    "chapter": "{{chapter.url}}"
+  },
+  "operations": {
+    "popular": {
+      "method": "GET",
+      "path": "https://{{siteLang | first | default('www')}}.novelcool.com/category/{{lang == 'en' ? 'Manga' : 'popular'}}.html",
+      "responseType": "html",
+      "items": "div.book-item",
+      "filter": "notEmpty(url) && contains(url, '/novel/') && notEmpty(title) && !contains(lower(_bookTypeClass), 'book-type-novel') && !contains(lower(_itemType), 'novel') && !contains(lower(_itemType), 'роман') && !contains(lower(_itemType), 'новелла') && !contains(lower(_itemType), 'livret') && !contains(lower(title), '(novel)') && !contains(lower(title), 'light novel') && (_views == '' || _views > 1)",
+      "map": {
+        "url": {
+          "selector": "div.book-pic a@href || div.book-info a@href",
+          "transforms": [
+            { "op": "trim" },
+            { "op": "urlResolve" }
+          ]
+        },
+        "id": {
+          "selector": "div.book-pic a@href || div.book-info a@href",
+          "transforms": [
+            { "op": "regex", "pattern": "/novel/([^/]+?)\\.html", "group": 1 }
+          ]
+        },
+        "title": {
+          "selector": "div.book-info .book-name || div.book-pic@title",
+          "transforms": [
+            { "op": "trim" }
+          ]
+        },
+        "thumbnailUrl": {
+          "selector": "div.book-pic img@lazy_url || div.book-pic img@cover_url || div.book-pic img@src",
+          "transforms": [
+            { "op": "trim" },
+            { "op": "urlResolve" }
+          ]
+        },
+        "synopsis": {
+          "selector": "div.book-summary-content || div.book-intro",
+          "transforms": [
+            { "op": "trim" }
+          ]
+        },
+        "genres": {
+          "selector": "div.book-tags .book-tag",
+          "all": true
+        },
+        "_bookTypeClass": "div.book-type@class",
+        "_itemType": "div.book-type",
+        "_views": {
+          "selector": "div.book-data-view || div:nth-child(4) > a:nth-child(1) > div:nth-child(4) > div:nth-child(1) > div:nth-child(2)",
+          "transforms": [
+            { "op": "replace", "from": ",", "to": "" },
+            { "op": "regex", "pattern": "(\\d+)", "group": 1 },
+            { "op": "parseNumber" }
+          ],
+          "default": ""
+        }
+      }
+    },
+    "latest": {
+      "method": "GET",
+      "path": "https://{{siteLang | first | default('www')}}.novelcool.com/category/latest.html",
+      "responseType": "html",
+      "items": "div.book-item",
+      "filter": "notEmpty(url) && contains(url, '/novel/') && notEmpty(title) && !contains(lower(_bookTypeClass), 'book-type-novel') && !contains(lower(_itemType), 'novel') && !contains(lower(_itemType), 'роман') && !contains(lower(_itemType), 'новелла') && !contains(lower(_itemType), 'livret') && !contains(lower(title), '(novel)') && !contains(lower(title), 'light novel') && (_views == '' || _views > 1)",
+      "map": {
+        "url": {
+          "selector": "div.book-pic a@href || div.book-info a@href",
+          "transforms": [
+            { "op": "trim" },
+            { "op": "urlResolve" }
+          ]
+        },
+        "id": {
+          "selector": "div.book-pic a@href || div.book-info a@href",
+          "transforms": [
+            { "op": "regex", "pattern": "/novel/([^/]+?)\\.html", "group": 1 }
+          ]
+        },
+        "title": {
+          "selector": "div.book-info .book-name || div.book-pic@title",
+          "transforms": [
+            { "op": "trim" }
+          ]
+        },
+        "thumbnailUrl": {
+          "selector": "div.book-pic img@lazy_url || div.book-pic img@cover_url || div.book-pic img@src",
+          "transforms": [
+            { "op": "trim" },
+            { "op": "urlResolve" }
+          ]
+        },
+        "synopsis": {
+          "selector": "div.book-summary-content || div.book-intro",
+          "transforms": [
+            { "op": "trim" }
+          ]
+        },
+        "genres": {
+          "selector": "div.book-tags .book-tag",
+          "all": true
+        },
+        "_bookTypeClass": "div.book-type@class",
+        "_itemType": "div.book-type",
+        "_views": {
+          "selector": "div.book-data-view || div:nth-child(4) > a:nth-child(1) > div:nth-child(4) > div:nth-child(1) > div:nth-child(2)",
+          "transforms": [
+            { "op": "replace", "from": ",", "to": "" },
+            { "op": "regex", "pattern": "(\\d+)", "group": 1 },
+            { "op": "parseNumber" }
+          ],
+          "default": ""
+        }
+      }
+    },
+    "search": {
+      "method": "GET",
+      "path": "https://{{siteLang | first | default('www')}}.novelcool.com/search/",
+      "query": {
+        "name": "{{query | omitIfBlank}}",
+        "page": "{{page > 1 ? page : omit}}"
+      },
+      "responseType": "html",
+      "items": "div.book-item",
+      "hasNextSelector": ".page-nav a .next:not(.next-disable), .page-nav a[href*='page=']",
+      "filter": "notEmpty(url) && contains(url, '/novel/') && notEmpty(title) && !contains(lower(_bookTypeClass), 'book-type-novel') && !contains(lower(_itemType), 'novel') && !contains(lower(_itemType), 'роман') && !contains(lower(_itemType), 'новелла') && !contains(lower(_itemType), 'livret') && !contains(lower(title), '(novel)') && !contains(lower(title), 'light novel')",
+      "map": {
+        "url": {
+          "selector": "div.book-pic a@href || div.book-info a@href",
+          "transforms": [
+            { "op": "trim" },
+            { "op": "urlResolve" }
+          ]
+        },
+        "id": {
+          "selector": "div.book-pic a@href || div.book-info a@href",
+          "transforms": [
+            { "op": "regex", "pattern": "/novel/([^/]+?)\\.html", "group": 1 }
+          ]
+        },
+        "title": {
+          "selector": "div.book-info .book-name || div.book-pic@title",
+          "transforms": [
+            { "op": "trim" }
+          ]
+        },
+        "thumbnailUrl": {
+          "selector": "div.book-pic img@lazy_url || div.book-pic img@cover_url || div.book-pic img@src",
+          "transforms": [
+            { "op": "trim" },
+            { "op": "urlResolve" }
+          ]
+        },
+        "synopsis": {
+          "selector": "div.book-summary-content || div.book-intro",
+          "transforms": [
+            { "op": "trim" }
+          ]
+        },
+        "genres": {
+          "selector": "div.book-tags .book-tag",
+          "all": true
+        },
+        "_bookTypeClass": "div.book-type@class",
+        "_itemType": "div.book-type"
+      }
+    },
+    "details": {
+      "method": "GET",
+      "path": "{{manga.url}}",
+      "responseType": "html",
+      "map": {
+        "title": {
+          "selector": ".bookinfo-title || .bk-side-intro-most > h1:nth-child(1) || h1.row-item || .book-info-title || .book-title || meta[property='og:title']@content",
+          "transforms": [
+            { "op": "trim" }
+          ]
+        },
+        "thumbnailUrl": {
+          "selector": "div.bookinfo-pic img@src || .book-info-cover img@src || .book-cover img@src || meta[property='og:image']@content",
+          "transforms": [
+            { "op": "trim" },
+            { "op": "urlResolve" }
+          ]
+        },
+        "synopsis": {
+          "selector": ".bk-summary-txt || .book-info-summary || .book-summary || div.for-pc:nth-child(3) > div:nth-child(2) > div:nth-child(1) || meta[name='description']@content",
+          "transforms": [
+            { "op": "trim" }
+          ]
+        },
+        "authors": {
+          "selector": "div.bookinfo-author a span || .bk-author || .book-author",
+          "all": true
+        },
+        "genres": {
+          "selector": "[itemprop=keywords] a || .bk-cate-item a || .bookinfo-category-list a",
+          "all": true
+        },
+        "status": {
+          "selector": ".bk-status-item > a || .bk-cate-type1 > a || .bk-state || .book-status",
+          "transforms": [
+            { "op": "trim" },
+            { "op": "lowercase" }
+          ],
+          "mapValues": {
+            "ongoing": "ONGOING",
+            "in progress": "ONGOING",
+            "em progresso": "ONGOING",
+            "em andamento": "ONGOING",
+            "en marcha": "ONGOING",
+            "en curso": "ONGOING",
+            "en cours": "ONGOING",
+            "laufend": "ONGOING",
+            "in corso": "ONGOING",
+            "в процессе": "ONGOING",
+            "completed": "COMPLETED",
+            "complete": "COMPLETED",
+            "completo": "COMPLETED",
+            "concluído": "COMPLETED",
+            "concluido": "COMPLETED",
+            "terminado": "COMPLETED",
+            "terminé": "COMPLETED",
+            "abgeschlossen": "COMPLETED",
+            "completato": "COMPLETED",
+            "завершён": "COMPLETED",
+            "hiatus": "ON_HIATUS",
+            "cancelled": "CANCELLED",
+            "dropped": "CANCELLED"
+          },
+          "default": "UNKNOWN"
+        }
+      }
+    },
+    "chapters": {
+      "method": "GET",
+      "path": "{{manga.url}}",
+      "responseType": "html",
+      "items": "div.chp-item || .chapter-item-list a[href*='/chapter/'] || .ch-list a[href*='/chapter/']",
+      "reverseItems": true,
+      "filter": "notEmpty(url) && contains(url, '/chapter/') && !contains(url, '/chapter//') && !contains(url, '-10-') && notEmpty(name)",
+      "map": {
+        "url": {
+          "selector": "a@href || @href",
+          "transforms": [
+            { "op": "trim" },
+            { "op": "urlResolve" }
+          ]
+        },
+        "id": {
+          "selector": "a@href || @href",
+          "transforms": [
+            { "op": "regex", "pattern": "/([0-9]+)(?:-\\d+-\\d+)?(?:\\.html|/)?$", "group": 1 }
+          ]
+        },
+        "name": {
+          "selector": "a@title || .chapter-item-headtitle || .name || a",
+          "transforms": [
+            { "op": "trim" }
+          ]
+        },
+        "chapterNumber": {
+          "selector": "a@title || .chapter-item-headtitle || .name || a",
+          "transforms": [
+            { "op": "regex", "pattern": "(\\d+(?:\\.\\d+)?)", "group": 1 },
+            { "op": "parseNumber" }
+          ]
+        },
+        "dateUpload": {
+          "selector": ".chapter-item-time || div:nth-child(1) > span:nth-child(3)",
+          "transforms": [
+            { "op": "trim" },
+            { "op": "parseDate" }
+          ]
+        }
+      }
+    },
+    "pages": {
+      "method": "GET",
+      "path": "{{chapter.url | regexReplace('(-\\\\d+-\\\\d+\\\\.html|\\\\.html|/)$', '')}}-10-1.html",
+      "responseType": "html",
+      "items": "section.mangaread-img img.mangaread-manga-pic, div.pic_box img, #viewer img, img.manga_pic",
+      "filter": "notEmpty(imageUrl) && !contains(lower(imageUrl), '/files/images/default/') && !contains(lower(imageUrl), '/files/images/logo/') && !contains(lower(imageUrl), '/files/images/unit/') && !contains(lower(imageUrl), 'cozygarden') && !contains(lower(imageUrl), '.svg') && !contains(lower(imageUrl), 'favicon')",
+      "pagination": {
+        "enabled": true,
+        "maxPages": 30,
+        "nextUrlSelector": ".mangaread-next-btn a[href*='-10-']:not([href$='-10-1.html'])@href"
+      },
+      "map": {
+        "imageUrl": {
+          "selector": "@src || @data-src || @lazy_url || @data-original",
+          "transforms": [
+            { "op": "trim" },
+            { "op": "urlResolve" }
+          ]
+        }
+      }
+    }
+  }
+}

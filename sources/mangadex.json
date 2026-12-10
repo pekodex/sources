@@ -128,6 +128,7 @@
         "demographic": "$.attributes.publicationDemographic",
         "originalLanguage": "$.attributes.originalLanguage",
         "availableLanguages": "$.attributes.availableTranslatedLanguages[*]",
+        "externalIds": "$.attributes.links",
         "thumbnailUrl": {
           "template": "{{notEmpty($.relationships[?(@.type=='cover_art')].attributes.fileName | first) ? 'https://uploads.mangadex.org/covers/' + $.id + '/' + ($.relationships[?(@.type=='cover_art')].attributes.fileName | first) + prefs.coverQuality : ''}}"
         }
@@ -167,6 +168,7 @@
         "demographic": "$.attributes.publicationDemographic",
         "originalLanguage": "$.attributes.originalLanguage",
         "availableLanguages": "$.attributes.availableTranslatedLanguages[*]",
+        "externalIds": "$.attributes.links",
         "thumbnailUrl": {
           "template": "{{notEmpty($.relationships[?(@.type=='cover_art')].attributes.fileName | first) ? 'https://uploads.mangadex.org/covers/' + $.id + '/' + ($.relationships[?(@.type=='cover_art')].attributes.fileName | first) + prefs.coverQuality : ''}}"
         },
@@ -194,7 +196,8 @@
         "order[volume]": "desc",
         "order[chapter]": "desc",
         "includeFuturePublishAt": "0",
-        "includeEmptyPages": "0"
+        "includeEmptyPages": "0",
+        "includeExternalUrl": "0"
       },
       "responseType": "json",
       "items": "$.data[*]",

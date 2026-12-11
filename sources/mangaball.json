@@ -3,7 +3,9 @@
   "id": "mangaball",
   "name": "Manga Ball",
   "baseUrl": "https://mangaball.net",
-  "mirrors": ["https://mangaball.com"],
+  "mirrors": [
+    "https://mangaball.com"
+  ],
   "contentWarning": "MIXED",
   "defaults": {
     "hideNsfw": false
@@ -22,7 +24,12 @@
   },
   "imageHeaders": [
     {
-      "hostSuffixes": ["mangaball.net", "mangaball.com", "poke-black-and-white.net", "red-and-blue.net"],
+      "hostSuffixes": [
+        "mangaball.net",
+        "mangaball.com",
+        "poke-black-and-white.net",
+        "red-and-blue.net"
+      ],
       "headers": {
         "Referer": "https://mangaball.net/"
       }
@@ -33,49 +40,174 @@
     "chapter": "{{baseUrl}}/chapter-detail/{{chapter.url}}"
   },
   "langMap": {
-    "ar": ["ar"],
-    "bg": ["bg"],
-    "bn": ["bn"],
-    "ca": ["ca", "ca-ad", "ca-es", "ca-fr", "ca-it", "ca-pt"],
-    "cs": ["cs"],
-    "da": ["da"],
-    "de": ["de"],
-    "el": ["el"],
-    "en": ["en"],
-    "es": ["es", "es-ar", "es-mx", "es-es", "es-la", "es-419"],
-    "fa": ["fa"],
-    "fi": ["fi"],
-    "fr": ["fr"],
-    "he": ["he"],
-    "hi": ["hi"],
-    "hu": ["hu"],
-    "id": ["id"],
-    "is": ["ib", "ib-is", "is"],
-    "it": ["it", "it-it"],
-    "ja": ["ja", "jp"],
-    "kn": ["kn", "kn-in", "kn-my", "kn-sg", "kn-tw"],
-    "ko": ["ko", "kr"],
-    "ml": ["ml", "ml-in", "ml-my", "ml-sg", "ml-tw"],
-    "ms": ["ms"],
-    "ne": ["ne"],
-    "nl": ["nl", "nl-be"],
-    "no": ["no"],
-    "pl": ["pl"],
-    "pt": ["pt-br", "pt-pt", "pt"],
-    "pt-BR": ["pt-br", "pt-pt"],
-    "ro": ["ro"],
-    "ru": ["ru"],
-    "sk": ["sk"],
-    "sl": ["sl"],
-    "sq": ["sq"],
-    "sr": ["sr", "sr-cyrl"],
-    "sv": ["sv"],
-    "ta": ["ta"],
-    "th": ["th", "th-hk", "th-kh", "th-la", "th-my", "th-sg"],
-    "tr": ["tr"],
-    "uk": ["uk"],
-    "vi": ["vi"],
-    "zh": ["zh", "zh-cn", "zh-hk", "zh-mo", "zh-sg", "zh-tw", "cn"]
+    "ar": [
+      "ar"
+    ],
+    "bg": [
+      "bg"
+    ],
+    "bn": [
+      "bn"
+    ],
+    "ca": [
+      "ca",
+      "ca-ad",
+      "ca-es",
+      "ca-fr",
+      "ca-it",
+      "ca-pt"
+    ],
+    "cs": [
+      "cs"
+    ],
+    "da": [
+      "da"
+    ],
+    "de": [
+      "de"
+    ],
+    "el": [
+      "el"
+    ],
+    "en": [
+      "en"
+    ],
+    "es": [
+      "es",
+      "es-ar",
+      "es-mx",
+      "es-es",
+      "es-la",
+      "es-419"
+    ],
+    "fa": [
+      "fa"
+    ],
+    "fi": [
+      "fi"
+    ],
+    "fr": [
+      "fr"
+    ],
+    "he": [
+      "he"
+    ],
+    "hi": [
+      "hi"
+    ],
+    "hu": [
+      "hu"
+    ],
+    "id": [
+      "id"
+    ],
+    "is": [
+      "ib",
+      "ib-is",
+      "is"
+    ],
+    "it": [
+      "it",
+      "it-it"
+    ],
+    "ja": [
+      "ja",
+      "jp"
+    ],
+    "kn": [
+      "kn",
+      "kn-in",
+      "kn-my",
+      "kn-sg",
+      "kn-tw"
+    ],
+    "ko": [
+      "ko",
+      "kr"
+    ],
+    "ml": [
+      "ml",
+      "ml-in",
+      "ml-my",
+      "ml-sg",
+      "ml-tw"
+    ],
+    "ms": [
+      "ms"
+    ],
+    "ne": [
+      "ne"
+    ],
+    "nl": [
+      "nl",
+      "nl-be"
+    ],
+    "no": [
+      "no"
+    ],
+    "pl": [
+      "pl"
+    ],
+    "pt": [
+      "pt-br",
+      "pt-pt",
+      "pt"
+    ],
+    "pt-BR": [
+      "pt-br",
+      "pt-pt"
+    ],
+    "ro": [
+      "ro"
+    ],
+    "ru": [
+      "ru"
+    ],
+    "sk": [
+      "sk"
+    ],
+    "sl": [
+      "sl"
+    ],
+    "sq": [
+      "sq"
+    ],
+    "sr": [
+      "sr",
+      "sr-cyrl"
+    ],
+    "sv": [
+      "sv"
+    ],
+    "ta": [
+      "ta"
+    ],
+    "th": [
+      "th",
+      "th-hk",
+      "th-kh",
+      "th-la",
+      "th-my",
+      "th-sg"
+    ],
+    "tr": [
+      "tr"
+    ],
+    "uk": [
+      "uk"
+    ],
+    "vi": [
+      "vi"
+    ],
+    "zh": [
+      "zh",
+      "zh-cn",
+      "zh-hk",
+      "zh-mo",
+      "zh-sg",
+      "zh-tw",
+      "cn"
+    ]
   },
   "filters": [
     {
@@ -85,12 +217,30 @@
       "default": "",
       "defaultAscending": false,
       "options": [
-        { "label": "Relevance", "value": "" },
-        { "label": "Latest Updated", "value": "lastupdate" },
-        { "label": "Most Viewed", "value": "views" },
-        { "label": "Top Rated", "value": "rating" },
-        { "label": "Recently Added", "value": "created_at" },
-        { "label": "Title", "value": "name" }
+        {
+          "label": "Relevance",
+          "value": ""
+        },
+        {
+          "label": "Latest Updated",
+          "value": "lastupdate"
+        },
+        {
+          "label": "Most Viewed",
+          "value": "views"
+        },
+        {
+          "label": "Top Rated",
+          "value": "rating"
+        },
+        {
+          "label": "Recently Added",
+          "value": "created_at"
+        },
+        {
+          "label": "Title",
+          "value": "name"
+        }
       ]
     },
     {
@@ -105,11 +255,26 @@
       "type": "select",
       "default": "",
       "options": [
-        { "label": "All", "value": "" },
-        { "label": "Manga", "value": "manga" },
-        { "label": "Manhwa", "value": "manhwa" },
-        { "label": "Manhua", "value": "manhua" },
-        { "label": "Comics", "value": "comics" }
+        {
+          "label": "All",
+          "value": ""
+        },
+        {
+          "label": "Manga",
+          "value": "manga"
+        },
+        {
+          "label": "Manhwa",
+          "value": "manhwa"
+        },
+        {
+          "label": "Manhua",
+          "value": "manhua"
+        },
+        {
+          "label": "Comics",
+          "value": "comics"
+        }
       ]
     },
     {
@@ -118,14 +283,38 @@
       "type": "select",
       "default": "",
       "options": [
-        { "label": "All", "value": "" },
-        { "label": "Japanese", "value": "ja" },
-        { "label": "Korean", "value": "ko" },
-        { "label": "Chinese", "value": "cn" },
-        { "label": "English", "value": "en" },
-        { "label": "Portuguese (BR)", "value": "pt-br" },
-        { "label": "Spanish", "value": "es" },
-        { "label": "French", "value": "fr" }
+        {
+          "label": "All",
+          "value": ""
+        },
+        {
+          "label": "Japanese",
+          "value": "ja"
+        },
+        {
+          "label": "Korean",
+          "value": "ko"
+        },
+        {
+          "label": "Chinese",
+          "value": "cn"
+        },
+        {
+          "label": "English",
+          "value": "en"
+        },
+        {
+          "label": "Portuguese (BR)",
+          "value": "pt-br"
+        },
+        {
+          "label": "Spanish",
+          "value": "es"
+        },
+        {
+          "label": "French",
+          "value": "fr"
+        }
       ]
     },
     {
@@ -134,11 +323,26 @@
       "type": "select",
       "default": "",
       "options": [
-        { "label": "All", "value": "" },
-        { "label": "Shounen", "value": "shounen" },
-        { "label": "Shoujo", "value": "shoujo" },
-        { "label": "Seinen", "value": "seinen" },
-        { "label": "Josei", "value": "josei" }
+        {
+          "label": "All",
+          "value": ""
+        },
+        {
+          "label": "Shounen",
+          "value": "shounen"
+        },
+        {
+          "label": "Shoujo",
+          "value": "shoujo"
+        },
+        {
+          "label": "Seinen",
+          "value": "seinen"
+        },
+        {
+          "label": "Josei",
+          "value": "josei"
+        }
       ]
     },
     {
@@ -147,11 +351,26 @@
       "type": "select",
       "default": "",
       "options": [
-        { "label": "All", "value": "" },
-        { "label": "Ongoing", "value": "ongoing" },
-        { "label": "Completed", "value": "completed" },
-        { "label": "Hiatus", "value": "hiatus" },
-        { "label": "Cancelled", "value": "cancelled" }
+        {
+          "label": "All",
+          "value": ""
+        },
+        {
+          "label": "Ongoing",
+          "value": "ongoing"
+        },
+        {
+          "label": "Completed",
+          "value": "completed"
+        },
+        {
+          "label": "Hiatus",
+          "value": "hiatus"
+        },
+        {
+          "label": "Cancelled",
+          "value": "cancelled"
+        }
       ]
     },
     {
@@ -160,8 +379,14 @@
       "type": "select",
       "default": "AND",
       "options": [
-        { "label": "AND", "value": "AND" },
-        { "label": "OR", "value": "OR" }
+        {
+          "label": "AND",
+          "value": "AND"
+        },
+        {
+          "label": "OR",
+          "value": "OR"
+        }
       ]
     },
     {
@@ -169,20 +394,62 @@
       "label": "Genre",
       "type": "tristate_group",
       "options": [
-        { "label": "Action", "value": "685146c5f3ed681c80f257e3" },
-        { "label": "Adventure", "value": "685146c5f3ed681c80f257e6" },
-        { "label": "Comedy", "value": "685146c5f3ed681c80f257e5" },
-        { "label": "Drama", "value": "685148cf15e8b86aae68e4dd" },
-        { "label": "Fantasy", "value": "685146c5f3ed681c80f257ea" },
-        { "label": "Horror", "value": "685148da15e8b86aae68e520" },
-        { "label": "Isekai", "value": "685146c5f3ed681c80f257e9" },
-        { "label": "Mystery", "value": "685148d215e8b86aae68e4f4" },
-        { "label": "Psychological", "value": "685148d715e8b86aae68e507" },
-        { "label": "Romance", "value": "685148cf15e8b86aae68e4db" },
-        { "label": "Sci-Fi", "value": "685148cf15e8b86aae68e4da" },
-        { "label": "Slice of Life", "value": "685148d015e8b86aae68e4e3" },
-        { "label": "Sports", "value": "685148f515e8b86aae68e588" },
-        { "label": "Thriller", "value": "685148d915e8b86aae68e51e" }
+        {
+          "label": "Action",
+          "value": "685146c5f3ed681c80f257e3"
+        },
+        {
+          "label": "Adventure",
+          "value": "685146c5f3ed681c80f257e6"
+        },
+        {
+          "label": "Comedy",
+          "value": "685146c5f3ed681c80f257e5"
+        },
+        {
+          "label": "Drama",
+          "value": "685148cf15e8b86aae68e4dd"
+        },
+        {
+          "label": "Fantasy",
+          "value": "685146c5f3ed681c80f257ea"
+        },
+        {
+          "label": "Horror",
+          "value": "685148da15e8b86aae68e520"
+        },
+        {
+          "label": "Isekai",
+          "value": "685146c5f3ed681c80f257e9"
+        },
+        {
+          "label": "Mystery",
+          "value": "685148d215e8b86aae68e4f4"
+        },
+        {
+          "label": "Psychological",
+          "value": "685148d715e8b86aae68e507"
+        },
+        {
+          "label": "Romance",
+          "value": "685148cf15e8b86aae68e4db"
+        },
+        {
+          "label": "Sci-Fi",
+          "value": "685148cf15e8b86aae68e4da"
+        },
+        {
+          "label": "Slice of Life",
+          "value": "685148d015e8b86aae68e4e3"
+        },
+        {
+          "label": "Sports",
+          "value": "685148f515e8b86aae68e588"
+        },
+        {
+          "label": "Thriller",
+          "value": "685148d915e8b86aae68e51e"
+        }
       ]
     }
   ],
@@ -229,7 +496,10 @@
         "title": "$.name",
         "memo.id": "$.id",
         "authors": {
-          "coalesce": ["$.author[*].name", "$.authors[*].name"]
+          "coalesce": [
+            "$.author[*].name",
+            "$.authors[*].name"
+          ]
         },
         "genres": "$.tags[*].name",
         "altTitles": "$.alternateName[*]",
@@ -241,7 +511,12 @@
         },
         "synopsis": {
           "path": "$.description[*]",
-          "transforms": [{ "op": "join", "sep": "\n\n" }]
+          "transforms": [
+            {
+              "op": "join",
+              "sep": "\n\n"
+            }
+          ]
         },
         "status": {
           "path": "$.status",
@@ -258,8 +533,14 @@
             {
               "path": "$.image.cover.path",
               "transforms": [
-                { "op": "trim" },
-                { "op": "replace", "from": "\\", "to": "/" },
+                {
+                  "op": "trim"
+                },
+                {
+                  "op": "replace",
+                  "from": "\\",
+                  "to": "/"
+                },
                 {
                   "op": "prefixIfNotStartsWith",
                   "prefix": "https://bulbasaur.poke-black-and-white.net/covers/",
@@ -273,6 +554,10 @@
             "$.image.cdn_mangaupdates"
           ]
         }
+      },
+      "cache": {
+        "ttlSeconds": 300,
+        "staleWhileRevalidateSeconds": 600
       }
     },
     "details": {
@@ -286,7 +571,10 @@
         "memo.id": "$.id",
         "title": "$.name",
         "authors": {
-          "coalesce": ["$.author[*].name", "$.authors[*].name"]
+          "coalesce": [
+            "$.author[*].name",
+            "$.authors[*].name"
+          ]
         },
         "genres": "$.tags[*].name",
         "altTitles": "$.alternateName[*]",
@@ -300,15 +588,26 @@
         "ratingCount": "$.ratings.total_rating",
         "synopsis": {
           "path": "$.description[*]",
-          "transforms": [{ "op": "join", "sep": "\n\n" }]
+          "transforms": [
+            {
+              "op": "join",
+              "sep": "\n\n"
+            }
+          ]
         },
         "thumbnailUrl": {
           "coalesce": [
             {
               "path": "$.image.cover.path",
               "transforms": [
-                { "op": "trim" },
-                { "op": "replace", "from": "\\", "to": "/" },
+                {
+                  "op": "trim"
+                },
+                {
+                  "op": "replace",
+                  "from": "\\",
+                  "to": "/"
+                },
                 {
                   "op": "prefixIfNotStartsWith",
                   "prefix": "https://bulbasaur.poke-black-and-white.net/covers/",
@@ -332,11 +631,18 @@
           },
           "default": "UNKNOWN"
         }
+      },
+      "cache": {
+        "ttlSeconds": 900,
+        "staleWhileRevalidateSeconds": 1800
       }
     },
     "chapters": {
       "ensure": [
-        { "ifMissing": "manga.memo.id", "run": "details" }
+        {
+          "ifMissing": "manga.memo.id",
+          "run": "details"
+        }
       ],
       "method": "POST",
       "path": "/api/v1/chapter/chapter-listing-by-title-id",
@@ -351,18 +657,31 @@
         "url": "$.id",
         "id": "$.id",
         "chapterNumber": {
-          "coalesce": ["$.number", "$.chapter_number"]
+          "coalesce": [
+            "$.number",
+            "$.chapter_number"
+          ]
         },
         "volume": "$.volume",
         "language": "$.lang",
         "scanlator": "$.group.name",
         "dateUpload": {
           "path": "$.created_at",
-          "transforms": [{ "op": "parseDate", "tz": "UTC" }]
+          "transforms": [
+            {
+              "op": "parseDate",
+              "tz": "UTC"
+            }
+          ]
         },
         "name": {
           "template": "{{volume > 0 ? 'Vol. ' + stripZero(volume) + ' ' : ''}}{{contains(trim(name), stripZero(number)) ? trim(name) : trim('Ch. ' + stripZero(number) + ' ' + trim(name))}}"
         }
+      },
+      "cache": {
+        "ttlSeconds": 900,
+        "staleWhileRevalidateSeconds": 1800,
+        "readOnly": true
       }
     },
     "pages": {
@@ -384,6 +703,11 @@
           "object_id": "{{chapter.url}}",
           "object_type": "chapter"
         }
+      },
+      "cache": {
+        "ttlSeconds": 1800,
+        "staleWhileRevalidateSeconds": 3600,
+        "ephemeralUrls": false
       }
     }
   }

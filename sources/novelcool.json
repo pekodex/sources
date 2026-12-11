@@ -22,17 +22,39 @@
     "ru"
   ],
   "langMap": {
-    "en": ["www"],
-    "pt": ["br"],
-    "pt-BR": ["br"],
-    "pt-PT": ["br"],
-    "br": ["br"],
-    "es": ["es"],
-    "es-LA": ["es"],
-    "fr": ["fr"],
-    "de": ["de"],
-    "it": ["it"],
-    "ru": ["ru"]
+    "en": [
+      "www"
+    ],
+    "pt": [
+      "br"
+    ],
+    "pt-BR": [
+      "br"
+    ],
+    "pt-PT": [
+      "br"
+    ],
+    "br": [
+      "br"
+    ],
+    "es": [
+      "es"
+    ],
+    "es-LA": [
+      "es"
+    ],
+    "fr": [
+      "fr"
+    ],
+    "de": [
+      "de"
+    ],
+    "it": [
+      "it"
+    ],
+    "ru": [
+      "ru"
+    ]
   },
   "contentWarning": "MIXED",
   "http": {
@@ -65,33 +87,49 @@
         "url": {
           "selector": "div.book-pic a@href || div.book-info a@href",
           "transforms": [
-            { "op": "trim" },
-            { "op": "urlResolve" }
+            {
+              "op": "trim"
+            },
+            {
+              "op": "urlResolve"
+            }
           ]
         },
         "id": {
           "selector": "div.book-pic a@href || div.book-info a@href",
           "transforms": [
-            { "op": "regex", "pattern": "/novel/([^/]+?)\\.html", "group": 1 }
+            {
+              "op": "regex",
+              "pattern": "/novel/([^/]+?)\\.html",
+              "group": 1
+            }
           ]
         },
         "title": {
           "selector": "div.book-info .book-name || div.book-pic@title",
           "transforms": [
-            { "op": "trim" }
+            {
+              "op": "trim"
+            }
           ]
         },
         "thumbnailUrl": {
           "selector": "div.book-pic img@lazy_url || div.book-pic img@cover_url || div.book-pic img@src",
           "transforms": [
-            { "op": "trim" },
-            { "op": "urlResolve" }
+            {
+              "op": "trim"
+            },
+            {
+              "op": "urlResolve"
+            }
           ]
         },
         "synopsis": {
           "selector": "div.book-summary-content || div.book-intro",
           "transforms": [
-            { "op": "trim" }
+            {
+              "op": "trim"
+            }
           ]
         },
         "genres": {
@@ -103,12 +141,26 @@
         "_views": {
           "selector": "div.book-data-view || div:nth-child(4) > a:nth-child(1) > div:nth-child(4) > div:nth-child(1) > div:nth-child(2)",
           "transforms": [
-            { "op": "replace", "from": ",", "to": "" },
-            { "op": "regex", "pattern": "(\\d+)", "group": 1 },
-            { "op": "parseNumber" }
+            {
+              "op": "replace",
+              "from": ",",
+              "to": ""
+            },
+            {
+              "op": "regex",
+              "pattern": "(\\d+)",
+              "group": 1
+            },
+            {
+              "op": "parseNumber"
+            }
           ],
           "default": ""
         }
+      },
+      "cache": {
+        "ttlSeconds": 900,
+        "staleWhileRevalidateSeconds": 1800
       }
     },
     "latest": {
@@ -121,33 +173,49 @@
         "url": {
           "selector": "div.book-pic a@href || div.book-info a@href",
           "transforms": [
-            { "op": "trim" },
-            { "op": "urlResolve" }
+            {
+              "op": "trim"
+            },
+            {
+              "op": "urlResolve"
+            }
           ]
         },
         "id": {
           "selector": "div.book-pic a@href || div.book-info a@href",
           "transforms": [
-            { "op": "regex", "pattern": "/novel/([^/]+?)\\.html", "group": 1 }
+            {
+              "op": "regex",
+              "pattern": "/novel/([^/]+?)\\.html",
+              "group": 1
+            }
           ]
         },
         "title": {
           "selector": "div.book-info .book-name || div.book-pic@title",
           "transforms": [
-            { "op": "trim" }
+            {
+              "op": "trim"
+            }
           ]
         },
         "thumbnailUrl": {
           "selector": "div.book-pic img@lazy_url || div.book-pic img@cover_url || div.book-pic img@src",
           "transforms": [
-            { "op": "trim" },
-            { "op": "urlResolve" }
+            {
+              "op": "trim"
+            },
+            {
+              "op": "urlResolve"
+            }
           ]
         },
         "synopsis": {
           "selector": "div.book-summary-content || div.book-intro",
           "transforms": [
-            { "op": "trim" }
+            {
+              "op": "trim"
+            }
           ]
         },
         "genres": {
@@ -159,12 +227,26 @@
         "_views": {
           "selector": "div.book-data-view || div:nth-child(4) > a:nth-child(1) > div:nth-child(4) > div:nth-child(1) > div:nth-child(2)",
           "transforms": [
-            { "op": "replace", "from": ",", "to": "" },
-            { "op": "regex", "pattern": "(\\d+)", "group": 1 },
-            { "op": "parseNumber" }
+            {
+              "op": "replace",
+              "from": ",",
+              "to": ""
+            },
+            {
+              "op": "regex",
+              "pattern": "(\\d+)",
+              "group": 1
+            },
+            {
+              "op": "parseNumber"
+            }
           ],
           "default": ""
         }
+      },
+      "cache": {
+        "ttlSeconds": 900,
+        "staleWhileRevalidateSeconds": 1800
       }
     },
     "search": {
@@ -182,33 +264,49 @@
         "url": {
           "selector": "div.book-pic a@href || div.book-info a@href",
           "transforms": [
-            { "op": "trim" },
-            { "op": "urlResolve" }
+            {
+              "op": "trim"
+            },
+            {
+              "op": "urlResolve"
+            }
           ]
         },
         "id": {
           "selector": "div.book-pic a@href || div.book-info a@href",
           "transforms": [
-            { "op": "regex", "pattern": "/novel/([^/]+?)\\.html", "group": 1 }
+            {
+              "op": "regex",
+              "pattern": "/novel/([^/]+?)\\.html",
+              "group": 1
+            }
           ]
         },
         "title": {
           "selector": "div.book-info .book-name || div.book-pic@title",
           "transforms": [
-            { "op": "trim" }
+            {
+              "op": "trim"
+            }
           ]
         },
         "thumbnailUrl": {
           "selector": "div.book-pic img@lazy_url || div.book-pic img@cover_url || div.book-pic img@src",
           "transforms": [
-            { "op": "trim" },
-            { "op": "urlResolve" }
+            {
+              "op": "trim"
+            },
+            {
+              "op": "urlResolve"
+            }
           ]
         },
         "synopsis": {
           "selector": "div.book-summary-content || div.book-intro",
           "transforms": [
-            { "op": "trim" }
+            {
+              "op": "trim"
+            }
           ]
         },
         "genres": {
@@ -217,6 +315,10 @@
         },
         "_bookTypeClass": "div.book-type@class",
         "_itemType": "div.book-type"
+      },
+      "cache": {
+        "ttlSeconds": 300,
+        "staleWhileRevalidateSeconds": 600
       }
     },
     "details": {
@@ -227,20 +329,28 @@
         "title": {
           "selector": ".bookinfo-title || .bk-side-intro-most > h1:nth-child(1) || h1.row-item || .book-info-title || .book-title || meta[property='og:title']@content",
           "transforms": [
-            { "op": "trim" }
+            {
+              "op": "trim"
+            }
           ]
         },
         "thumbnailUrl": {
           "selector": "div.bookinfo-pic img@src || .book-info-cover img@src || .book-cover img@src || meta[property='og:image']@content",
           "transforms": [
-            { "op": "trim" },
-            { "op": "urlResolve" }
+            {
+              "op": "trim"
+            },
+            {
+              "op": "urlResolve"
+            }
           ]
         },
         "synopsis": {
           "selector": ".bk-summary-txt || .book-info-summary || .book-summary || div.for-pc:nth-child(3) > div:nth-child(2) > div:nth-child(1) || meta[name='description']@content",
           "transforms": [
-            { "op": "trim" }
+            {
+              "op": "trim"
+            }
           ]
         },
         "authors": {
@@ -254,8 +364,12 @@
         "status": {
           "selector": ".bk-status-item > a || .bk-cate-type1 > a || .bk-state || .book-status",
           "transforms": [
-            { "op": "trim" },
-            { "op": "lowercase" }
+            {
+              "op": "trim"
+            },
+            {
+              "op": "lowercase"
+            }
           ],
           "mapValues": {
             "ongoing": "ONGOING",
@@ -284,6 +398,10 @@
           },
           "default": "UNKNOWN"
         }
+      },
+      "cache": {
+        "ttlSeconds": 900,
+        "staleWhileRevalidateSeconds": 1800
       }
     },
     "chapters": {
@@ -297,36 +415,60 @@
         "url": {
           "selector": "a@href || @href",
           "transforms": [
-            { "op": "trim" },
-            { "op": "urlResolve" }
+            {
+              "op": "trim"
+            },
+            {
+              "op": "urlResolve"
+            }
           ]
         },
         "id": {
           "selector": "a@href || @href",
           "transforms": [
-            { "op": "regex", "pattern": "/([0-9]+)(?:-\\d+-\\d+)?(?:\\.html|/)?$", "group": 1 }
+            {
+              "op": "regex",
+              "pattern": "/([0-9]+)(?:-\\d+-\\d+)?(?:\\.html|/)?$",
+              "group": 1
+            }
           ]
         },
         "name": {
           "selector": "a@title || .chapter-item-headtitle || .name || a",
           "transforms": [
-            { "op": "trim" }
+            {
+              "op": "trim"
+            }
           ]
         },
         "chapterNumber": {
           "selector": "a@title || .chapter-item-headtitle || .name || a",
           "transforms": [
-            { "op": "regex", "pattern": "(\\d+(?:\\.\\d+)?)", "group": 1 },
-            { "op": "parseNumber" }
+            {
+              "op": "regex",
+              "pattern": "(\\d+(?:\\.\\d+)?)",
+              "group": 1
+            },
+            {
+              "op": "parseNumber"
+            }
           ]
         },
         "dateUpload": {
           "selector": ".chapter-item-time || div:nth-child(1) > span:nth-child(3)",
           "transforms": [
-            { "op": "trim" },
-            { "op": "parseDate" }
+            {
+              "op": "trim"
+            },
+            {
+              "op": "parseDate"
+            }
           ]
         }
+      },
+      "cache": {
+        "ttlSeconds": 900,
+        "staleWhileRevalidateSeconds": 1800
       }
     },
     "pages": {
@@ -344,10 +486,18 @@
         "imageUrl": {
           "selector": "@src || @data-src || @lazy_url || @data-original",
           "transforms": [
-            { "op": "trim" },
-            { "op": "urlResolve" }
+            {
+              "op": "trim"
+            },
+            {
+              "op": "urlResolve"
+            }
           ]
         }
+      },
+      "cache": {
+        "ttlSeconds": 300,
+        "ephemeralUrls": true
       }
     }
   }

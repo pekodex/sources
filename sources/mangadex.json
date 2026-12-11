@@ -6,7 +6,11 @@
   "contentWarning": "MIXED",
   "defaults": {
     "coverQuality": ".512.jpg",
-    "contentRatings": ["safe", "suggestive", "erotica"],
+    "contentRatings": [
+      "safe",
+      "suggestive",
+      "erotica"
+    ],
     "dataSaver": false
   },
   "http": {
@@ -19,7 +23,10 @@
   },
   "imageHeaders": [
     {
-      "hostSuffixes": ["mangadex.org", "mangadex.network"],
+      "hostSuffixes": [
+        "mangadex.org",
+        "mangadex.network"
+      ],
       "headers": {
         "Referer": "https://mangadex.org/"
       }
@@ -30,27 +37,72 @@
     "chapter": "https://mangadex.org/chapter/{{chapter.url}}"
   },
   "langMap": {
-    "pt-BR": ["pt-br"],
-    "pt": ["pt-br", "pt"],
-    "en": ["en"],
-    "es": ["es", "es-la"],
-    "es-419": ["es-la"],
-    "ja": ["ja"],
-    "ko": ["ko"],
-    "zh": ["zh", "zh-hk"],
-    "zh-Hans": ["zh"],
-    "zh-Hant": ["zh-hk"],
-    "fr": ["fr"],
-    "de": ["de"],
-    "it": ["it"],
-    "ru": ["ru"],
-    "id": ["id"],
-    "vi": ["vi"],
-    "th": ["th"],
-    "tr": ["tr"],
-    "pl": ["pl"],
-    "uk": ["uk"],
-    "ar": ["ar"]
+    "pt-BR": [
+      "pt-br"
+    ],
+    "pt": [
+      "pt-br",
+      "pt"
+    ],
+    "en": [
+      "en"
+    ],
+    "es": [
+      "es",
+      "es-la"
+    ],
+    "es-419": [
+      "es-la"
+    ],
+    "ja": [
+      "ja"
+    ],
+    "ko": [
+      "ko"
+    ],
+    "zh": [
+      "zh",
+      "zh-hk"
+    ],
+    "zh-Hans": [
+      "zh"
+    ],
+    "zh-Hant": [
+      "zh-hk"
+    ],
+    "fr": [
+      "fr"
+    ],
+    "de": [
+      "de"
+    ],
+    "it": [
+      "it"
+    ],
+    "ru": [
+      "ru"
+    ],
+    "id": [
+      "id"
+    ],
+    "vi": [
+      "vi"
+    ],
+    "th": [
+      "th"
+    ],
+    "tr": [
+      "tr"
+    ],
+    "pl": [
+      "pl"
+    ],
+    "uk": [
+      "uk"
+    ],
+    "ar": [
+      "ar"
+    ]
   },
   "filters": [
     {
@@ -59,11 +111,26 @@
       "type": "select",
       "default": "",
       "options": [
-        { "label": "All", "value": "" },
-        { "label": "Ongoing", "value": "ongoing" },
-        { "label": "Completed", "value": "completed" },
-        { "label": "Hiatus", "value": "hiatus" },
-        { "label": "Cancelled", "value": "cancelled" }
+        {
+          "label": "All",
+          "value": ""
+        },
+        {
+          "label": "Ongoing",
+          "value": "ongoing"
+        },
+        {
+          "label": "Completed",
+          "value": "completed"
+        },
+        {
+          "label": "Hiatus",
+          "value": "hiatus"
+        },
+        {
+          "label": "Cancelled",
+          "value": "cancelled"
+        }
       ]
     },
     {
@@ -72,11 +139,26 @@
       "type": "select",
       "default": "",
       "options": [
-        { "label": "All", "value": "" },
-        { "label": "Shounen", "value": "shounen" },
-        { "label": "Shoujo", "value": "shoujo" },
-        { "label": "Seinen", "value": "seinen" },
-        { "label": "Josei", "value": "josei" }
+        {
+          "label": "All",
+          "value": ""
+        },
+        {
+          "label": "Shounen",
+          "value": "shounen"
+        },
+        {
+          "label": "Shoujo",
+          "value": "shoujo"
+        },
+        {
+          "label": "Seinen",
+          "value": "seinen"
+        },
+        {
+          "label": "Josei",
+          "value": "josei"
+        }
       ]
     }
   ],
@@ -99,7 +181,9 @@
       "query": {
         "limit": "20",
         "offset": "{{(page - 1) * 20}}",
-        "includes[]": ["cover_art"],
+        "includes[]": [
+          "cover_art"
+        ],
         "hasAvailableChapters": "true",
         "availableTranslatedLanguage[]": "{{siteLang}}",
         "contentRating[]": "{{prefs.contentRatings}}",
@@ -121,7 +205,14 @@
             "$.attributes.title.en",
             "$.attributes.title['pt-br']",
             "$.attributes.title['ja-ro']",
-            { "path": "$.attributes.title[*]", "transforms": [{ "op": "first" }] }
+            {
+              "path": "$.attributes.title[*]",
+              "transforms": [
+                {
+                  "op": "first"
+                }
+              ]
+            }
           ]
         },
         "contentRating": "$.attributes.contentRating",
@@ -132,13 +223,21 @@
         "thumbnailUrl": {
           "template": "{{notEmpty($.relationships[?(@.type=='cover_art')].attributes.fileName | first) ? 'https://uploads.mangadex.org/covers/' + $.id + '/' + ($.relationships[?(@.type=='cover_art')].attributes.fileName | first) + prefs.coverQuality : ''}}"
         }
+      },
+      "cache": {
+        "ttlSeconds": 300,
+        "staleWhileRevalidateSeconds": 600
       }
     },
     "details": {
       "method": "GET",
       "path": "/manga/{{manga.memo.id | default(manga.url)}}",
       "query": {
-        "includes[]": ["cover_art", "author", "artist"]
+        "includes[]": [
+          "cover_art",
+          "author",
+          "artist"
+        ]
       },
       "responseType": "json",
       "root": "$.data",
@@ -151,14 +250,28 @@
             "$.attributes.title.en",
             "$.attributes.title['pt-br']",
             "$.attributes.title['ja-ro']",
-            { "path": "$.attributes.title[*]", "transforms": [{ "op": "first" }] }
+            {
+              "path": "$.attributes.title[*]",
+              "transforms": [
+                {
+                  "op": "first"
+                }
+              ]
+            }
           ]
         },
         "synopsis": {
           "coalesce": [
             "$.attributes.description['pt-br']",
             "$.attributes.description.en",
-            { "path": "$.attributes.description[*]", "transforms": [{ "op": "first" }] }
+            {
+              "path": "$.attributes.description[*]",
+              "transforms": [
+                {
+                  "op": "first"
+                }
+              ]
+            }
           ]
         },
         "authors": "$.relationships[?(@.type=='author')].attributes.name",
@@ -182,6 +295,10 @@
           },
           "default": "UNKNOWN"
         }
+      },
+      "cache": {
+        "ttlSeconds": 900,
+        "staleWhileRevalidateSeconds": 1800
       }
     },
     "chapters": {
@@ -190,7 +307,9 @@
       "query": {
         "limit": "500",
         "offset": "{{offset}}",
-        "includes[]": ["scanlation_group"],
+        "includes[]": [
+          "scanlation_group"
+        ],
         "translatedLanguage[]": "{{siteLang}}",
         "contentRating[]": "{{prefs.contentRatings}}",
         "order[volume]": "desc",
@@ -217,15 +336,29 @@
         "language": "$.attributes.translatedLanguage",
         "scanlator": {
           "path": "$.relationships[?(@.type=='scanlation_group')].attributes.name",
-          "transforms": [{ "op": "join", "sep": " & " }]
+          "transforms": [
+            {
+              "op": "join",
+              "sep": " & "
+            }
+          ]
         },
         "dateUpload": {
           "path": "$.attributes.publishAt",
-          "transforms": [{ "op": "parseDate", "tz": "UTC" }]
+          "transforms": [
+            {
+              "op": "parseDate",
+              "tz": "UTC"
+            }
+          ]
         },
         "name": {
           "template": "{{notEmpty($.attributes.volume) ? 'Vol. ' + $.attributes.volume + ' ' : ''}}{{notEmpty($.attributes.chapter) ? 'Ch. ' + $.attributes.chapter : 'Oneshot'}}{{notEmpty($.attributes.title) ? ' - ' + trim($.attributes.title) : ''}}"
         }
+      },
+      "cache": {
+        "ttlSeconds": 900,
+        "staleWhileRevalidateSeconds": 1800
       }
     },
     "pages": {
@@ -237,6 +370,10 @@
         "imageUrl": {
           "template": "{{doc.baseUrl}}/{{prefs.dataSaver ? 'data-saver' : 'data'}}/{{doc.chapter.hash}}/{{$}}"
         }
+      },
+      "cache": {
+        "ttlSeconds": 600,
+        "ephemeralUrls": true
       }
     }
   }
